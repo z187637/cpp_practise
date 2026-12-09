@@ -30,5 +30,8 @@
     <ClCompile Include="Learing_STL.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="learing_buildMaxHeap.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
